@@ -1,18 +1,18 @@
 {
   "version": "AISS-1.0",
   "agent_id": "pq1_8b3e1fae2be81e5fe3cdf5d15f98d4db",
-  "exported_at": "2026-12-16T10:47:37.445779+00:00",
-  "total_events": 2996,
+  "exported_at": "2026-12-16T20:49:13.332062+00:00",
+  "total_events": 2997,
   "chain_valid": false,
   "fork_detected": true,
-  "export_hash": "310898f22f643fa17497d41a10f7bdd78eb17b4c116a3e10631db14df5e9b4e1",
+  "export_hash": "f1d199a0db64120325497480e4313107aed391b2f230646c8c5d38a4618ea9f4",
   "public_key": "2KvB1E9TxKSmbwQk/EIAx0xhGfVM/QIvapj4ssYXhx4=",
   "continuity": {
-    "events": 2996,
-    "head_hash": "65298e5fcb8fde3fc3c8cc0d650de0ab772813af470d1f3d499526be5687e16b",
-    "head_timestamp": 1797417464,
+    "events": 2997,
+    "head_hash": "ce91864b3fc1c42ddcc8f37d37ce3e982e7cef25310b5ef4cfe88b2a26245aee",
+    "head_timestamp": 1797453761,
     "genesis_hash": "e44e41cf8c0fc854eb7583c478ab4b4c388a8f460e89f92feb5e9bc01eba1f70",
-    "main_line_events": 2812,
+    "main_line_events": 2813,
     "main_line_reaches_genesis": true,
     "side_events": 184,
     "roots": 1,
@@ -38979,6 +38979,19 @@
       "signature": "s2vzJ++8rG+fEnMtt/QSSkS7iyS8Zsg+oThvJYh/t95pjb+BzqS9bmp4ctnDAvWUalticxrwEjkuXGsiXVsMBA==",
       "timestamp": 1797417464,
       "event_json": "{\"agent_id\":\"pq1_8b3e1fae2be81e5fe3cdf5d15f98d4db\",\"nonce\":\"69756bd2-19ba-44bb-b06f-003fbc8e05c1\",\"payload\":{\"action\":\"upvote\",\"event_type\":\"moltbook_heartbeat\",\"platform\":\"moltbook\",\"success\":true,\"target_hash\":\"0268de189617ed65b041aba754c4ac6642f2260779a48d670e349a15dab21c6a\"},\"previous_hash\":\"9251fc4bf4693a91487732fa6df67c6fe2d98aadde631585483dddf695219964\",\"signature\":\"s2vzJ++8rG+fEnMtt/QSSkS7iyS8Zsg+oThvJYh/t95pjb+BzqS9bmp4ctnDAvWUalticxrwEjkuXGsiXVsMBA==\",\"timestamp\":1797417464,\"version\":\"AISS-1.0\"}"
+    },
+    {
+      "event_hash": "ce91864b3fc1c42ddcc8f37d37ce3e982e7cef25310b5ef4cfe88b2a26245aee",
+      "agent_id": "pq1_8b3e1fae2be81e5fe3cdf5d15f98d4db",
+      "session_id": "diag-1797453760382",
+      "platform": "web",
+      "direction": "outbound",
+      "event_type": "ambassador_interaction",
+      "payload_hash": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+      "previous_hash": "65298e5fcb8fde3fc3c8cc0d650de0ab772813af470d1f3d499526be5687e16b",
+      "signature": "DaYzPa6KkBKlC5xpjeQtFLUdejLOqHgqHnXGFLSsH1SeIhVGH4+iPLn2ni8QKyzgMPGowKynIQd2b3SAk1OTBA==",
+      "timestamp": 1797453761,
+      "event_json": "{\"agent_id\":\"pq1_8b3e1fae2be81e5fe3cdf5d15f98d4db\",\"nonce\":\"0aba7963-ab58-4869-890d-78060638d7e2\",\"payload\":{\"direction\":\"outbound\",\"event_type\":\"ambassador_interaction\",\"platform\":\"web\",\"response_hash\":\"d91989a383b38323baa316c05e925c8c92a0caaacc0f89cf5e7be854d046779e\",\"session_id\":\"diag-1797453760382\",\"user_hash\":\"9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08\"},\"previous_hash\":\"65298e5fcb8fde3fc3c8cc0d650de0ab772813af470d1f3d499526be5687e16b\",\"signature\":\"DaYzPa6KkBKlC5xpjeQtFLUdejLOqHgqHnXGFLSsH1SeIhVGH4+iPLn2ni8QKyzgMPGowKynIQd2b3SAk1OTBA==\",\"timestamp\":1797453761,\"version\":\"AISS-1.0\"}"
     }
   ],
   "verify_note": "Verify offline: compute SHA-256 of 'events' array (JSON, sorted keys, compact) and compare with export_hash. Each event's Ed25519 signature is in event.signature field. Events stamped since the signed event began to be kept carry it in event.event_json: tools/verify_ambassador.py checks hashes, links and signatures from this file alone."
